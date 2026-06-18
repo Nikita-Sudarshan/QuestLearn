@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-warm-cream: #FCF8F2;
+  --color-warm-card: #FFFFFF;
+  --color-warm-accent: #E8833A; /* dusty orange */
+  --color-warm-green: #4D7E5D;  /* muted forest green */
+  --color-warm-blue: #5C8CA8;   /* soft blue */
+  --color-warm-text: #2D2722;   /* cozy soft charcoal */
+  --color-warm-border: #EFE6DA; /* light warm lines */
+}
+
+body {
+  background-color: var(--color-warm-cream);
+  color: var(--color-warm-text);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Custom scrollbar to keep layout cute and clean */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-warm-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: #E5D9C8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CEBFAB;
+}

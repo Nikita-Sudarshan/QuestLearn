@@ -1,0 +1,6 @@
+{
+  "name": "QuestLearn",
+  "description": "A gamified DSA learning platform with story-based missions and interactive challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
